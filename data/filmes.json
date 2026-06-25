@@ -1,0 +1,72 @@
+[
+    {
+        "id": "F001",
+        "titulo": "A Rede Social",
+        "ano": 2010,
+        "genero": "Drama biografico",
+        "duracaoMin": 120,
+        "nota": 8.1,
+        "assistido": true,
+        "indicadoPor": "Professor"
+    },
+    {
+        "id": "F002",
+        "titulo": "O Jogo da Imitação",
+        "ano": 2014,
+        "genero": "Drama historico",
+        "duracaoMin": 113,
+        "nota": 8.0,
+        "assistido": true,
+        "indicadoPor": "Professor"
+    },
+    {
+        "id": "F003",
+        "titulo": "Estrelas Alem do Tempo",
+        "ano": 2016,
+        "genero": "Drama",
+        "duracaoMin": 127,
+        "nota": 7.8,
+        "assistido": false,
+        "indicadoPor": "Professor"
+    },
+    {
+        "id": "F004",
+        "titulo": "Piratas da Informatica",
+        "ano": 1999,
+        "genero": "Biografia tecnologia",
+        "duracaoMin": 95,
+        "nota": 7.2,
+        "assistido": false,
+        "indicadoPor": "Professor"
+    },
+    {
+        "id": "F005",
+        "titulo": "Privacidade Hackeada",
+        "ano": 2019,
+        "genero": "Documentario",
+        "duracaoMin": 139,
+        "nota": 8.7,
+        "assistido": false,
+        "indicadoPor": "Aluno"
+    },
+    {
+        "id": "F006",
+        "titulo": "Zero Days",
+        "ano": 2016,
+        "genero": "Documentario",
+        "duracaoMin": 116,
+        "nota": 8.3,
+        "assistido": true,
+        "indicadoPor": "Aluno"
+    },
+    {
+        "id": "F007",
+        "titulo": "Jobs",
+        "ano": 2013,
+        "genero": "Biografia",
+        "duracaoMin": 128,
+        "nota": 6.0,
+        "assistido": false,
+        "indicadoPor": "Aluno"
+    }
+]

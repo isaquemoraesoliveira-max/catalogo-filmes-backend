@@ -1,0 +1,19 @@
+{
+  "name": "catalogo-filmes-backend",
+  "version": "1.0.0",
+  "description": "Mini projeto de teste: catalogo de filmes com Node.js,JSON, API, ordenacao e busca",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "api",
+    "json",
+    "filmes"
+  ],
+  "author": "",
+  "license": "MIT"
+}
